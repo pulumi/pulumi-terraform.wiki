@@ -142,7 +142,10 @@ emitted about resources and data sources which are present in the Terraform
 provider, but are not mapped into the Pulumi provider. For example:
 
 ```
-TODO: Add examples here
+warning: resource aws_securityhub_account not found in provider map; skipping
+warning: resource aws_transfer_server not found in provider map; skipping
+warning: data source aws_api_gateway_vpc_link not found in provider map; skipping
+warning: Could not find docs for resource aws_ecr_credentials; consider overriding doc source location
 ```
 
 1. For each resource and data source mentioned in the warnings, edit
