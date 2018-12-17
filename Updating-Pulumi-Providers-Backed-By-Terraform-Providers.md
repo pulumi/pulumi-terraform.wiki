@@ -59,6 +59,7 @@ The process for updating a provider is conceptually straightforward:
 1. Run `tfgen` to pick up changes to generated code, and commit those changes.
 1. Work through the warnings produced by `tfgen` in order to map new resources
    and data sources.
+1. Release a new version of the provider and the accompanying SDKs.
 
 The following section walks through each step of this process in detail. The
 example uses `terraform-provider-aws`, though other providers follow the same
@@ -68,7 +69,6 @@ process.
 
 _Note: this step only applies if the provider is based on a fork of the upstream
 Terraform provider._
-
 
 1. Find the tag corresponding to the version you wish to update to in the
    upstream repository. These are generally named `vX.Y.Z`.
