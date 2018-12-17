@@ -174,6 +174,11 @@ warning: Could not find docs for resource aws_ecr_credentials; consider overridi
 
 ### Release a new version of the provider and SDKs
 
+_Note: In order to push tags to the `pulumi` repositories, one must have commit
+access to those repositories. If you are not a member of the Pulumi Organization
+on GitHub, it is best to ask in the #contributing channel on the community Slack
+for a team member to make a release for you._
+
 Once the update is complete, a new version of the provider and accompanying SDKs
 should be released.
 
