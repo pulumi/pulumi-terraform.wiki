@@ -172,6 +172,29 @@ warning: Could not find docs for resource aws_ecr_credentials; consider overridi
 1. Push to the `origin` remote (if you have access, or personal fork if not),
    and open a pull request with your changes.
 
+### Release a new version of the provider and SDKs
+
+Once the update is complete, a new version of the provider and accompanying SDKs
+should be released.
+
+1. Ensure that `CHANGELOG.md` contains a description of which version of the
+   Terraform provider the new version is based on. Add a date to the version to
+   be released, and add a new header for the next - unreleased - version.
+1. Create a tag at pointing at the commit to release, with a version number
+   matching the one in the CHANGELOG:
+   ```shell
+   # After updating the CHANGELOG, and merging the change
+   $ git checkout master
+   $ git tag v0.16.5
+   $ git push origin v0.16.5
+   ```
+   If the aim is to create a release candidate, postfix the release number with
+   `-rcX`, where `X` is the release candidate number.
+1. The build and release will proceed as a consequence of pushing the new tag.
+   Although tests will have been run prior to each update being merged, it
+   is a good idea to test that the resulting packages are usable once the release
+   is complete.
+
 [1]: https://github.com/pulumi/pulumi-terraform
 [2]: https://github.com/golang/dep
 [3]: https://github.com/kardianos/govendor
