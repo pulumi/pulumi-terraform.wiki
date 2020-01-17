@@ -1,3 +1,7 @@
+# OUT OF DATE - DO NOT USE
+
+This content is almost all out of date - and should not be relied upon.  @stack72 and/or @jen20 will update with up-to-date instructions.
+
 ## Background
 
 Several Pulumi providers make use of the Terraform Bridge to expose the
